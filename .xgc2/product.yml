@@ -1,7 +1,7 @@
 schema: xgc2.product.v1
 id: xgc2-fs150
 name: XGC2 FS150 Robot
-version: 0.2.0-5
+version: 0.2.0-6
 kind: mixed
 summary: Real FS150 robot onboard profile, documentation, and runtime dependency aggregation.
 groups:
@@ -22,7 +22,7 @@ apt:
   - ros-noetic-mavros
   - ros-noetic-mavros-extras
   - ros-noetic-vrpn-client-ros
-  - xgc2-mavlink-router (>= 3.0.0-7+focal)
+  - xgc2-mavlink-router (>= 3.0.0-14+focal)
   recommends:
   - xgc2-media-edge (>= 0.7.0-1~focal)
   - gstreamer1.0-tools
@@ -59,4 +59,4 @@ release:
     xgc2-mavlink-router: verify
     xgc2-media-edge: verify
   apt_versions:
-    focal: 0.2.0-5
+    focal: 0.2.0-6

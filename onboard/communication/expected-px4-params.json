@@ -4,6 +4,7 @@
   "params": {
     "SER_TEL1_BAUD": 921600,
     "MAV_0_CONFIG": 101,
+    "IMU_INTEG_RATE": 800,
     "SYS_MC_EST_GROUP": 2,
     "EKF2_AID_MASK": 24,
     "EKF2_HGT_MODE": 3,

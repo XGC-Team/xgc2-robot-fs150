@@ -106,7 +106,7 @@ Section: metapackages
 Priority: optional
 Architecture: all
 Maintainer: XGC2 <apt@example.com>
-Depends: chrony, python3, ros-noetic-ros-base, ros-noetic-mavros, ros-noetic-mavros-extras, ros-noetic-vrpn-client-ros, xgc2-mavlink-router (>= 3.0.0-7+focal)
+Depends: chrony, python3, ros-noetic-ros-base, ros-noetic-mavros, ros-noetic-mavros-extras, ros-noetic-vrpn-client-ros, xgc2-mavlink-router (>= 3.0.0-14+focal)
 Recommends: htop, i2c-tools, iproute2, net-tools, python3-pip, socat, tmux, usbutils
 Breaks: xgc2-fs150-mavlink-router (<< 0.2.0-3)
 Replaces: xgc2-fs150-mavlink-router (<< 0.2.0-3)
@@ -185,7 +185,7 @@ Section: misc
 Priority: optional
 Architecture: all
 Maintainer: XGC2 <apt@example.com>
-Depends: xgc2-mavlink-router (>= 3.0.0-7+focal), bash
+Depends: xgc2-mavlink-router (>= 3.0.0-14+focal), bash
 Description: XGC2 FS150 MAVLink router service
  FS150-specific MAVLink router configuration and systemd units.
  It uses /usr/bin/mavlink-routerd from xgc2-mavlink-router, listens on
